@@ -1,0 +1,1 @@
+Ingests HAProxy JSON lines from stdin, gracefully handles empty input streams, and prints aggregated backend status summary counts.
