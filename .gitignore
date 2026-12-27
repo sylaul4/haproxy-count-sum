@@ -1,0 +1,7 @@
+bin/
+*.test
+coverage/
+build/
+.DS_Store
+.cache/
+out/
